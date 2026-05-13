@@ -1,6 +1,7 @@
 # Privacy Policy
 
 **Effective Date: [21.01.2016]**
+**Last Updated: [13.05.2026]**
 
 ## 1. Introduction
 
@@ -11,44 +12,55 @@ Welcome to "Kubaturnik Lite" (the "App"). We respect your privacy and are commit
 ### 2.1 Types of Data Collected
 
 We collect the following data:
-- **Email**: for data synchronization, licenses and transferring user calculations to a new device.
-- **Photos**: that users can attach to their calculations.
+
+* **Email**: for data synchronization, license management, and transferring user calculations to a new device.
+* **Photos**: that users may attach to their calculations.
 
 ### 2.2 Methods of Data Collection
 
 Data is collected in the following ways:
-- Through user input via forms in the app.
-- Automatically during app usage.
+
+* Through user input via forms in the App.
+* Automatically during App usage.
 
 ### 2.3 Purposes of Data Collection
 
 We use your data for the following purposes:
-- Ensuring the functionality of the app.
-- Synchronising data and transferring calculations to a new device.
-- Improving app performance.
-- Analytics and advertising.
 
-## 3. Data Storage
+* Ensuring the functionality of the App.
+* Synchronizing data and transferring calculations to a new device.
+* Improving App performance.
+* Analytics and advertising.
+
+## 3. Sharing Data with Third Parties
+
+Some data may be processed by third-party services required for the operation of the App, analytics, advertising, and payment processing.
+
+## 4. Data Storage
 
 User data is stored:
-- On the user’s device.
-- In our backend.
 
-We do not use a separate backend server for data storage. Data is stored until the user decides to delete it.
-## 4. User Rights
+* On the user’s device.
+* On servers required for the operation of the App.
+
+Data is stored until the user decides to delete it.
+
+## 5. User Rights
 
 Users have the right to:
-- Completely delete all documents and data from the app.
-- Contact us to inquire about their data.
 
-## 5. Contact Information
+* Completely delete all documents and data from the App.
+* Contact us to inquire about their data.
+* Request deletion of their account and related data.
 
-If you have any questions about this Policy or wish to exercise your rights, please contact us at: [mobile.shift.llc@gmail.com](mailto:mobile.shift.llc@gmail.com).
+## 6. Contact Information
 
-## 6. Updates to the Privacy Policy
+If you have any questions about this Policy or wish to exercise your rights, please contact us at: [[mobile.shift.llc@gmail.com](mailto:mobile.shift.llc@gmail.com)](mailto:mobile.shift.llc@gmail.com)
+
+## 7. Updates to the Privacy Policy
 
 We may update this Privacy Policy from time to time. All changes will be published in an open repository on GitHub. We recommend periodically checking the Policy for any updates.
 
-## 7. Conclusion
+## 8. Conclusion
 
 By using our App, you agree to this Privacy Policy. If you do not agree with any terms of the Policy, please do not use the App.
