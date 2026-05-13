@@ -11,7 +11,7 @@ Welcome to "Kubaturnik Lite" (the "App"). We respect your privacy and are commit
 ### 2.1 Types of Data Collected
 
 We collect the following data:
-- **Email**: for data synchronization in Firebase and transferring user calculations to a new device.
+- **Email**: for data synchronization, licenses and transferring user calculations to a new device.
 - **Photos**: that users can attach to their calculations.
 
 ### 2.2 Methods of Data Collection
@@ -32,10 +32,9 @@ We use your data for the following purposes:
 
 User data is stored:
 - On the user’s device.
-- In Firebase.
+- In our backend.
 
-We do not use a separate backend server for data storage. Data is stored until the user decides to delete it. Standard Firebase security measures are applied to protect the data.
-
+We do not use a separate backend server for data storage. Data is stored until the user decides to delete it.
 ## 4. User Rights
 
 Users have the right to:
